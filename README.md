@@ -10,7 +10,7 @@ PHP SDK for integrating with the [Genuka](https://genuka.com) e-commerce platfor
 ## Installation
 
 ```bash
-composer require genuka/genuka-php
+composer require usegenuka/genuka-php
 ```
 
 ## Quick Start

@@ -1,5 +1,5 @@
 {
-  "name": "genuka/genuka-php",
+  "name": "usegenuka/genuka-php",
   "description": "PHP SDK for Genuka e-commerce platform API",
   "type": "library",
   "require": {

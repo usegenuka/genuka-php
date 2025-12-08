@@ -1,5 +1,9 @@
 # Genuka PHP SDK
 
+[![Tests](https://github.com/usegenuka/genuka-php/actions/workflows/tests.yml/badge.svg)](https://github.com/usegenuka/genuka-php/actions/workflows/tests.yml)
+[![PHP Version](https://img.shields.io/packagist/php-v/usegenuka/genuka-php.svg)](https://packagist.org/packages/usegenuka/genuka-php)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 PHP SDK for integrating with the [Genuka](https://genuka.com) e-commerce platform API.
 
 ## Requirements
